@@ -106,6 +106,11 @@
               # Flatten
               -
                 - file: flatten
+              # Attributes
+              - file: attributes
+                owner: nobody
+                group: nogroup
+                mode: "0640"
               # State
               - file: state_present_implicit
               - file: state_present
