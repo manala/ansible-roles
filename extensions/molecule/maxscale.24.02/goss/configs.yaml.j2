@@ -35,6 +35,13 @@ file:
     owner: root
     group: root
     mode: "0644"
+  # Default - Attributes
+  {{ tests_dir }}/default/attributes:
+    exists: true
+    filetype: file
+    owner: nobody
+    group: nogroup
+    mode: "0640"
   # Default - State
   {{ tests_dir }}/default/state_present_implicit:
     exists: true

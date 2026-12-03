@@ -22,9 +22,9 @@
   ansible.builtin.template:
     src: "{{ item.template }}"
     dest: "{{ item.file }}"
-    owner: root
-    group: root
-    mode: "0644"
+    owner: "{{ item.owner | default('root') }}"
+    group: "{{ item.group | default('root') }}"
+    mode: "{{ item.mode | default('0644') }}"
   loop: |
     {{ query(
       'manala.roles.templates_exclusive',

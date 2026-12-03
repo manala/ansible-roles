@@ -61,6 +61,12 @@ manala_maxscale_configs:
     template: my_maxscale_template.cnf.j2
     config:
       Foo: bar
+  # Custom file attributes (default to root:root 0644)
+  - file: tls.key
+    config: "{{ my_tls_private_key }}"
+    owner: root
+    group: maxscale
+    mode: "0640"
   # Ensure config is absent
   - file: absent.cnf
     state: absent # "present" by default
