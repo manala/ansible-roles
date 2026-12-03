@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- [Php] 8.6 support
+
 ## [6.2.1] - 2026-12-03
 
 ### Added
