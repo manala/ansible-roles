@@ -41,7 +41,7 @@
 ;                            (IPv6 and IPv4-mapped) on a specific port;
 ;   '/path/to/unix/socket' - to listen on a unix socket.
 ; Note: This value is mandatory.
-{{ config | manala.roles.php_fpm_pools_parameter('listen', default='/run/php/php8.5-fpm.sock') }}
+{{ config | manala.roles.php_fpm_pools_parameter('listen', default='/run/php/php8.6-fpm.sock') }}
 
 ; Set listen(2) backlog.
 ; Default Value: 511 (-1 on Linux, FreeBSD and OpenBSD)
@@ -252,7 +252,7 @@
 ;   last request memory:  0
 ;
 ; Note: There is a real-time FPM status monitoring sample web page available
-;       It's available in: /usr/share/php/8.5/fpm/status.html
+;       It's available in: /usr/share/php/8.6/fpm/status.html
 ;
 ; Note: The value must start with a leading slash (/). The value can be
 ;       anything, but it may not be a good idea to use the .php extension or it
@@ -332,7 +332,7 @@
 ;      it must be associated with embraces to specify the name of the header:
 ;      - %{Content-Type}o
 ;      - %{X-Powered-By}o
-;      - %{Transfert-Encoding}o
+;      - %{Transfer-Encoding}o
 ;      - ....
 ;  %p: PID of the child that serviced the request
 ;  %P: PID of the parent of the child that serviced the request
