@@ -178,7 +178,7 @@ Exclusivity (all repositories non defined by role will be deleted)
 manala_apt_repositories_exclusive: true
 ```
 
-Starting with Debian 12 Bookworm, default debian repositories are no longer in `/etc/apt/source.list` file, but in a `/etc/apt/source.list.d/debian.sources` file. Using exclusive without specifying explicitely this repo will delete the file and remove access to default debian packages.
+Starting with Debian 12 Bookworm, default debian repositories are no longer in `/etc/apt/source.list` file, but in a `/etc/apt/source.list.d/debian.sources` file. Using exclusive without specifying explicitly this repo will delete the file and remove access to default debian packages.
 To continue using default debian repositories with exclusive, use:
 
 ```yaml
