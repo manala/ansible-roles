@@ -40,7 +40,7 @@ ansible-galaxy collection install manala.roles:==1.0.0
 
 In case of unavailability of ansible-galaxy, we host a tar.gz of every version of our collection on github:
   - Check latest version available [here](https://github.com/manala/ansible-roles/releases)
-  - Use your prefered method:
+  - Use your preferred method:
     - cli:
       ```shell
       ansible-galaxy collection install https://github.com/manala/ansible-roles/releases/download/$VERSION/manala-roles-$VERSION.tar.gz

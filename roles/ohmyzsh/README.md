@@ -57,7 +57,7 @@ manala_ohmyzsh_users:
       plugins: [git, debian, common-aliases, history, history-substring-search]
   # Dict config
   - user: root
-    group: foo # Default to user primary group, but can be overriden
+    group: foo # Default to user primary group, but can be overridden
     config:
       ZSH_THEME: default.prod
       plugins: [git, debian, common-aliases, history, history-substring-search]
